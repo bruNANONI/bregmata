@@ -1,0 +1,25 @@
+{
+    "name": "Lawrence Dudley",
+    "age": 103,
+    "address": {
+        "street": "Jeffery Isle",
+        "city": "Jesusfurt",
+        "state": "Delaware",
+        "zip": "63731"
+    },
+    "contact": {
+        "phone": "(763)826-1155x725",
+        "servicePhone": "800836731"
+    },
+    "birthday": "1922-24-08",
+    "ip": "213.228.230.126",
+    "foo": "bar",
+    "profile": {
+        "about": "Reality number wife likely provide draw public. Impact blue five less movement material some.",
+        "bio": "Partner program modern. Likely improve we teach letter idea. Process avoid start wish paper low truth teach."
+    },
+    "currency": [
+        "TJS",
+        "Tajikistani somoni"
+    ]
+}
