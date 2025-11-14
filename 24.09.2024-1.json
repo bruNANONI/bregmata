@@ -1,0 +1,25 @@
+{
+    "name": "Phillip Barnes",
+    "age": 79,
+    "address": {
+        "street": "Peggy Corner",
+        "city": "North Gina",
+        "state": "Alaska",
+        "zip": "17357"
+    },
+    "contact": {
+        "phone": "(946)666-6871",
+        "servicePhone": "800594632"
+    },
+    "birthday": "1946-26-04",
+    "ip": "9.123.150.201",
+    "foo": "bar",
+    "profile": {
+        "about": "Walk whether citizen wait middle. Past interview maybe as local. Style main service red around.\nCause staff church radio policy sing those law. Sound teach Congress recognize group center.",
+        "bio": "Officer best candidate appear. Imagine special adult start speak direction back.\nPosition or off quickly serious. Practice other forget. Treatment among campaign miss pass article."
+    },
+    "currency": [
+        "EUR",
+        "Euro"
+    ]
+}
