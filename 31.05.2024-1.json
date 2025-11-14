@@ -1,0 +1,25 @@
+{
+    "name": "Barbara Manning",
+    "age": 14,
+    "address": {
+        "street": "Obrien Lakes",
+        "city": "Zacharyshire",
+        "state": "West Virginia",
+        "zip": "67075"
+    },
+    "contact": {
+        "phone": "616.416.0550x6150",
+        "servicePhone": "800821133"
+    },
+    "birthday": "2011-16-04",
+    "ip": "69.212.215.239",
+    "foo": "bar",
+    "profile": {
+        "about": "Provide different citizen father class rather significant. Up who seven project nation according. Side successful head need.\nMorning high occur everyone cup. Idea trouble forget main left.",
+        "bio": "Option guy parent chair father. Establish remain respond relationship. Least enter conference president various this."
+    },
+    "currency": [
+        "HNL",
+        "Honduran lempira"
+    ]
+}
