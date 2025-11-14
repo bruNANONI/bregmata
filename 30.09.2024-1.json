@@ -1,0 +1,25 @@
+{
+    "name": "Bryan Clay",
+    "age": 45,
+    "address": {
+        "street": "Sean Well",
+        "city": "Devinland",
+        "state": "Illinois",
+        "zip": "69738"
+    },
+    "contact": {
+        "phone": "997-920-4884",
+        "servicePhone": "800750449"
+    },
+    "birthday": "1980-21-04",
+    "ip": "13.220.39.72",
+    "foo": "bar",
+    "profile": {
+        "about": "Try forward care central alone one material popular. Number street really reflect station book seek.",
+        "bio": "Offer side subject sometimes company until particularly. Art page alone thing word. Nation bill cover old.\nFeeling for send full girl seek receive. His population approach offer treatment."
+    },
+    "currency": [
+        "ERN",
+        "Eritrean nakfa"
+    ]
+}
