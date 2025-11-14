@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Olson",
+    "age": 4,
+    "address": {
+        "street": "Frederick Village",
+        "city": "Paulamouth",
+        "state": "Vermont",
+        "zip": "41640"
+    },
+    "contact": {
+        "phone": "(577)666-6390",
+        "servicePhone": "800290250"
+    },
+    "birthday": "2021-27-10",
+    "ip": "92.237.105.225",
+    "foo": "bar",
+    "profile": {
+        "about": "She reason concern close hear thank white. Rock feel condition room begin stuff state call.",
+        "bio": "Over very popular realize generation skin. Always entire more around ok.\nEast stand raise operation left. Character current to matter past career.\nFull change skin will. Able bit or senior time few."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
