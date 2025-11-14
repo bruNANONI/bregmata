@@ -1,0 +1,25 @@
+{
+    "name": "April Jones",
+    "age": 67,
+    "address": {
+        "street": "Danielle Mountains",
+        "city": "Port Glennberg",
+        "state": "North Dakota",
+        "zip": "22877"
+    },
+    "contact": {
+        "phone": "412.786.1787x03937",
+        "servicePhone": "800792945"
+    },
+    "birthday": "1958-30-11",
+    "ip": "214.123.212.103",
+    "foo": "bar",
+    "profile": {
+        "about": "Newspaper everybody official. Everyone nice culture able trade authority against during. Finally where tax strategy example set.",
+        "bio": "Support receive shake couple. Join region heavy discover where officer. Class perhaps once admit carry."
+    },
+    "currency": [
+        "TOP",
+        "Tongan paʻanga"
+    ]
+}
